@@ -1,0 +1,632 @@
+/* ✅ RESET GERAL E FONTES */
+* {
+  margin: 0;  /* Remove todas as margens padrão de todos os elementos */
+  padding: 0;  /* Remove todos os espaçamentos internos padrão */
+  box-sizing: border-box;  /* Ajusta o cálculo de largura e altura para incluir bordas e padding */
+  font-family: 'monospace', sans-serif;  /* Define a fonte padrão como monospace ou sans-serif */
+  font-size: 20px;  /* Define o tamanho padrão da fonte como 20px */
+}
+
+/* ===================== */
+/*✅ ESTILO GERAL DO BODY */
+/* ===================== */
+body {
+  background: linear-gradient(to bottom, #ffffff, #ffffff);  /* Gradiente de fundo (branco para branco, sem variação) */
+  color: #000000;  /* Cor do texto preta */
+  line-height: 1.6;  /* Define o espaçamento entre linhas como 1.6 vezes o tamanho da fonte */
+}
+
+/* ======================*/
+/*      ✅ .foto       */
+/* =====================*/
+
+
+.foto {
+  width: 50px;  /* Define a largura da imagem como 50px */
+  height: auto;  /* Ajusta a altura automaticamente para manter a proporção */
+}
+
+
+
+/* ===================== */
+/* ✅ MENU DE NAVEGAÇÃO (nav)*/
+/* ===================== */
+nav {
+  background-color: #ffffff00;  /* Define o fundo do nav como transparente */
+  padding: 1rem;  /* Adiciona um padding de 1rem dentro do nav */
+  text-align: center;  /* Centraliza o conteúdo dentro do nav */
+}
+
+nav ul {
+  list-style: none;  /* Remove os marcadores das listas */
+  display: flex;  /* Exibe os itens da lista em linha (horizontalmente) */
+  justify-content: center;  /* Centraliza os itens dentro da lista */
+  gap: 3rem;  /* Define espaçamento de 3rem entre os itens da lista */
+}
+
+nav a {
+  color: #000;  /* Cor do texto dos links (preto) */
+  text-decoration: none;  /* Remove o sublinhado dos links */
+  font-weight: bold;  /* Deixa o texto dos links em negrito */
+  transition: color 0.3s;  /* Cria uma transição suave de cor ao interagir com o link */
+}
+
+nav a:hover {
+  color: #555554;  /* Muda a cor do link ao passar o mouse */
+}
+
+
+/* ===================== */
+/* ✅ SEÇÕES DA PÁGINA (section)*/
+/* ===================== */
+section {
+  padding: 9rem 0rem;  /* Adiciona espaçamento interno de 9rem em cima e embaixo */
+  text-align: center;  /* Centraliza o conteúdo dentro da seção */
+}
+
+section#sobre, section#contato {
+  background-color: #ff0000;  /* Altera o fundo para vermelho nas seções sobre e contato */
+}
+
+section#produtos {
+  background: linear-gradient(to right, #a046ea, #FF00CC, #00EFFF);  /* Gradiente de fundo para a seção produtos */
+  padding: 3rem 2rem;  /* Adiciona padding de 3rem no topo e 2rem nas laterais */
+}
+
+#produtos h2 {
+  font-size: 2.5rem;  /* Tamanho do título dentro da seção de produtos */
+  color: #f306cb;  /* Cor do texto como rosa */
+  margin-bottom: 3rem;  /* Adiciona margem embaixo do título */
+}
+
+
+/* Container dos cards de produto */
+.produtos {
+  display: flex;  /* Organiza os itens em linha */
+  justify-content: center;  /* Centraliza os itens na linha */
+  gap: 1rem;  /* Define 1rem de espaçamento entre os itens */
+  flex-wrap: wrap;  /* Permite que os itens se movam para a linha seguinte se necessário */
+}
+
+/* ===================== */
+/* ✅CARD DE PRODUTO       */
+/* ===================== */
+.card {
+  background-color: #ffffff;  /* Fundo branco */
+  padding: 2rem;  /* Padding de 2rem ao redor do conteúdo */
+  border-radius: 50px;  /* Bordas arredondadas (50px) */
+  box-shadow: 0 10px 30px rgba(190, 129, 190, 0);  /* Sombra suave, sem cor visível */
+  width: 300px;  /* Largura fixa de 300px */
+  text-align: center;  /* Centraliza o texto dentro do card */
+  transition: transform 0.3s, box-shadow 0.3s;  /* Efeito de transformação e sombra ao interagir */
+  border: 2px solid #000;  /* Borda preta ao redor do card */
+}
+
+.tabela{
+  margin-left: 0px;  /* Remove a margem à esquerda do elemento */
+  width: 200px;  /* Define a largura do elemento como 200 pixels */
+}
+
+
+.card:hover {
+  transform: scale(1.05);  /* Aumenta ligeiramente o tamanho do card ao passar o mouse */
+  box-shadow: 0 15px 40px rgb(33, 151, 172);  /* Sombra maior ao interagir */
+}
+
+.card h3 {
+  font-size: 1.4rem;  /* Define o tamanho da fonte como 1.4rem */
+  font-weight: bold;  /* Deixa o texto em negrito */
+  color: #000000;  /* Define a cor do texto como preto */
+  margin-bottom: 1rem;  /* Adiciona uma margem de 1rem abaixo do título */
+}
+
+
+.card p {
+  font-size: 1.2rem;  /* Define o tamanho da fonte como 1.2rem */
+  color: #333;  /* Define a cor do texto como um tom escuro de cinza */
+  line-height: 1.5rem;  /* Define o espaçamento entre as linhas de texto como 1.5rem */
+}
+
+
+/* ===================== */
+/* ✅ PÁGINA DE LOGIN */
+/* ===================== */
+.login-body {
+  background: linear-gradient(135deg, #ea4646, #FF00CC, #00EFFF);  /* Define um gradiente de fundo */
+  display: flex;  /* Define um layout flexível */
+  align-items: center;  /* Alinha os itens no centro ao longo do eixo vertical */
+  justify-content: center;  /* Alinha os itens no centro ao longo do eixo horizontal */
+  min-height: 100vh;  /* Define a altura mínima como 100% da altura da tela (100% da altura da viewport) */
+  padding: 20px;  /* Adiciona 20px de espaçamento interno em todas as direções */
+}
+
+.login-container {
+  background-color: #ffffff;  /* Cor de fundo branca */
+  padding: 100px;  /* Adiciona 100px de espaçamento interno em todas as direções */
+  border-radius: 16px;  /* Arredonda as bordas do contêiner em 16px */
+  box-shadow: 15px 10px 25px rgba(0, 0, 0, 0.1);  /* Adiciona uma sombra suave ao redor do contêiner */
+  width: 1800px;  /* Define a largura do contêiner como 1800px */
+  max-width: 1950px;  /* Define a largura máxima do contêiner como 1950px */
+}
+
+
+/*--CADASTRO--*/
+
+.login-logo {
+  width: 900px;  /* Define a largura do logotipo como 900px */
+  margin-bottom: 200px;  /* Adiciona uma margem inferior de 200px */
+}
+
+
+.login-container h2 {
+  margin-bottom: 0.5rem;  /* Adiciona uma margem inferior de 0.5rem */
+  color: #000000;  /* Define a cor do texto como preto (#000000) */
+  text-align: center;  /* Centraliza o texto horizontalmente */
+}
+
+
+.login-container form {
+  padding: 150px;  /* Adiciona 150px de espaçamento interno em todos os lados */
+  display: flex;  /* Define o layout do formulário como flexbox */
+  flex-direction: column;  /* Organiza os itens do formulário em uma coluna */
+  gap: 1rem;  /* Adiciona um espaço de 1rem entre os itens dentro do formulário */
+}
+
+
+.login-container label {
+  text-align: left;  /* Alinha o texto à esquerda dentro do label */
+  font-weight: bold;  /* Define o peso da fonte como negrito */
+  color: #000000;  /* Define a cor do texto como preto */
+}
+
+
+.login-container input { 
+  padding: 0.75rem;  /* 0.75rem de preenchimento interno ao redor do conteúdo do campo de entrada */
+  border: 1px solid #000000; /*Aplica uma borda de 1 pixel de largura, de estilo sólido e cor preta*/
+  border-radius: 10px;  /* efine um raio de borda de 10 pixels, o que faz com que os cantos do campo de entrada sejam arredondados.*/
+  font-size: 1rem; /* Define o tamanho da fonte dentro do campo de entrada como 1rem */
+}
+
+.login-container button {
+  background-color: #ffffff; /* Define a cor de fundo do botão como branca */
+  color: rgb(0, 0, 0);  /* Define a cor do texto no botão como preta */
+  padding: 0.75rem;  /* Define o preenchimento interno do botão como 0.75rem.*/
+  border: 1px solid #000000;  /*  Aplica uma borda de 1 pixel de largura, de estilo sólido e cor preta*/
+  border-radius: 10px; /*Defin Define o peso da fonte como negrito */
+  cursor: pointer; /*  Define o cursor como ponteiro (pointer), que aparece como uma mão quando o usuário passa o mouse sobre o botão*/
+  transition: background 0.3s;  /*Definição: Aplica uma transição suave de 0.3 segundos para a propriedade de fundo (background) do botão.*/
+}
+
+.login-container button:hover {
+  background-color: hsl(212, 100%, 50%); /* A cor de fundo do botão é alterada para o valor especificado em HSL (Hue, Saturation, Lightness)*/
+  
+}
+
+.login-info {
+  margin-top: 1rem; /* Esta propriedade adiciona uma margem superior de 1 rem ao elemento com a classe*/
+  font-size: 0.9rem; /* Define o tamanho da fonte do conteúdo dentro do elemento com a classe */
+  text-align: center; /* Alinha o texto dentro do elemento .login-info ao centro.*/
+}
+
+.login-info a {
+  color: #000;  /*Define a cor do texto do link como preto*/
+  text-decoration: none;  /* Remove a decoração de texto padrão do link, que geralmente é o sublinhado.*/
+  font-weight: bold;  /* Define o peso da fonte do link para negrito*/
+}
+
+.login-info a:hover {
+  text-decoration: underline; /*  Aplica um sublinhado ao texto do link*/
+}
+
+/* ===================== */
+/*  ✅PÁGINA DE PAINEL     */
+/* ===================== */
+.painel-body {
+  background: linear-gradient(135deg, #a046ea, #FF00CC, #00EFFF); /* Fundo em degradê diagonal com 3 cores vibrantes */
+  display: flex;                          /* Usa Flexbox para facilitar centralização */
+  align-items: center;                   /* Alinha verticalmente ao centro */
+  justify-content: center;              /* Alinha horizontalmente ao centro */
+  min-height: 100vh;                    /* Ocupa no mínimo 100% da altura da tela */
+  padding: 20px;                        /* Espaço interno de 20px */
+}
+
+.painel-container {
+  background-color: #fff;              /* Fundo branco para o painel */
+  padding: 40px;                       /* Espaçamento interno mais generoso */
+  border-radius: 16px;                 /* Cantos arredondados */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Sombra suave ao redor do painel */
+  max-width: 400px;                    /* Largura máxima de 400px */
+  width: 100%;                         /* Ocupa toda a largura disponível até 400px */
+  text-align: center;                  /* Centraliza o texto dentro do painel */
+}
+
+.painel-container h1 {
+  font-size: 2rem;                     /* Tamanho grande para o título */
+  margin-bottom: 10px;                /* Espaço abaixo do título */
+  color: #000;                         /* Cor preta para o texto */
+}
+
+.painel-container p {
+  margin-bottom: 30px;                /* Espaço abaixo do parágrafo */
+  font-size: 1rem;                    /* Tamanho padrão de texto */
+}
+
+.painel-links {
+  display: flex;                      /* Usa Flexbox para os links */
+  flex-direction: column;            /* Coloca os links um embaixo do outro */
+  gap: 15px;                          /* Espaçamento de 15px entre os links */
+}
+
+.painel-links a {
+  text-decoration: none;             /* Remove o sublinhado dos links */
+  background-color: transparent;     /* Fundo transparente inicialmente */
+  color: #000;                        /* Cor preta do texto do link */
+  padding: 12px;                      /* Espaçamento interno do botão */
+  border-radius: 40px;               /* Cantos bem arredondados (formato pílula) */
+  font-weight: bold;                 /* Texto em negrito */
+  transition: background-color 0.3s; /* Transição suave da cor de fundo */
+  border: 2px solid #000;            /* Borda preta de 2px */
+}
+
+.painel-links a:hover {
+  background-color: #f5cbee;         /* Fundo rosa-claro ao passar o mouse */
+}
+
+
+/* ===================== */
+/*  ✅TABELA DE ESTOQUE     */
+/* ===================== */
+.tabela-estoque {
+  width: 100%;                         /* Ocupa toda a largura disponível do contêiner */
+  max-width: 5000px;                   /* Limita a largura máxima a 5000px (valor bem alto) */
+  margin: 4rem auto;                   /* Espaço externo de 4rem e centralização horizontal */
+  border-collapse: collapse;          /* Remove espaços entre as bordas das células */
+  border: 2px solid #000;             /* Borda preta de 2px ao redor da tabela */
+  background-color: #fff;             /* Fundo branco da tabela */
+  font-size: 1rem;                    /* Tamanho de fonte padrão */
+  border-radius: 12px;                /* Cantos levemente arredondados */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidade */
+  overflow: hidden;                   /* Esconde conteúdo que ultrapassar a borda arredondada */
+}
+
+.tabela-estoque thead {
+  background: linear-gradient(to right, #a046ea, #FF00CC, #00EFFF); /* Degradê horizontal no cabeçalho */
+  color: white;                      /* Texto branco no cabeçalho */
+  font-weight: bold;                /* Texto em negrito */
+}
+
+.tabela-estoque th,
+.tabela-estoque td {
+  padding: 12px 16px;               /* Espaçamento interno das células */
+  border-bottom: 1px solid #ddd;   /* Linha cinza clara separando as linhas */
+  text-align: center;              /* Alinhamento centralizado do texto */
+}
+
+.tabela-estoque tbody tr:hover {
+  background-color: #fdf0ff;       /* Fundo roxinho claro ao passar o mouse sobre a linha */
+  transition: background-color 0.3s; /* Transição suave de cor ao passar o mouse */
+}
+
+/* ===================== */
+/* ✅FORMULÁRIO CONTRATO LOGIN   */
+/* ===================== */
+.container {
+  max-width: 800px;         /* Largura máxima do container: 800px */
+  width: -10px;             /* ⚠️ Valor incorreto: -10px não é válido; isso provavelmente deve ser removido ou ajustado */
+  margin: 50px auto;        /* Margem de 50px em cima/baixo e centraliza horizontalmente (auto) */
+  background: #ffffff;      /* Fundo branco */
+  padding:180px;            /* Espaçamento interno grande (180px em todos os lados) */
+  border-radius: 12px;      /* Cantos arredondados com 12px */
+  text-align: center;       /* Centraliza o conteúdo do texto */
+}
+
+.container h2 {
+  color: #000000;           /* Cor preta para o título (h2) */
+  margin-bottom: 20px;      /* Espaço abaixo do título */
+}
+
+.container p {
+  font-size: 1.2em;         /* Tamanho da fonte um pouco maior que o normal */
+  margin-bottom: 20px;      /* Espaço abaixo do parágrafo */
+}
+
+form {
+  display: flex;            /* Usa Flexbox para organizar os elementos do formulário */
+  flex-direction: column;   /* Alinha os elementos em coluna (um embaixo do outro) */
+  align-items: center;      /* Centraliza os elementos horizontalmente */
+  gap: 15px;                /* Espaço entre os elementos */
+}
+
+form input,
+form textarea {
+  width: 100%;              /* Ocupa toda a largura disponível do contêiner pai */
+  max-width: 500px;         /* Mas no máximo 500px de largura */
+  padding: 12px;            /* Espaçamento interno de 12px */
+  border: 1px solid #000;   /* Borda preta de 1px */
+  border-radius: 8px;       /* Cantos arredondados */
+  font-size: 1em;           /* Tamanho padrão da fonte */
+}
+
+form textarea {
+  resize: vertical;         /* Permite redimensionar a altura do textarea (verticalmente apenas) */
+  height: 100px;            /* Altura inicial de 100px */
+}
+
+form button {
+  padding: 10px 25px;       /* Espaçamento interno: 10px acima/baixo e 25px laterais */
+  background-color: #ffffff;/* Fundo branco */
+  border: 1px solid #000;   /* Borda preta */
+  color: rgba(0, 0, 0, 0.801); /* Cor do texto: preto com um pouco de transparência */
+  font-weight: bold;        /* Texto em negrito */
+  border-radius: 100px;     /* Borda super arredondada (formato de pílula) */
+  cursor: pointer;          /* Muda o cursor para "mãozinha" ao passar o mouse */
+  transition: background-color 0.3s; /* Transição suave da cor de fundo em 0.3s */
+}
+
+form button:hover {
+  background-color: #bcbebdbb; /* Cor de fundo cinza-claro quando o mouse está sobre o botão */
+}
+
+
+/* ===================== */
+/* ✅FOOTER                */
+/* ===================== */
+footer {
+  background-color: #000000;   /* Cor de fundo roxo escuro para o rodapé */
+  color: white;                /* Cor do texto em branco */
+  text-align: center;          /* Centraliza o texto horizontalmente */
+  padding: 10px;               /* Espaço interno de 10px em todos os lados */
+  font-size: 0.9em;            /* Tamanho da fonte um pouco menor que o padrão */
+  margin-top: 40px;            /* Espaço de 40px acima do rodapé (separação do conteúdo anterior) */
+}
+
+a {
+  color: #19151f;              /* Cor escura para os links */
+  text-decoration: none;       /* Remove o sublinhado dos links */
+  text-align: center;          /* Centraliza o texto dos links (caso o link ocupe uma área de bloco) */
+}
+
+
+/* ===================== */
+/* ✅RESPONSIVO            */
+/* ===================== */
+@media (max-width: 768px) { /* Regras aplicadas apenas em telas menores que 768px (responsividade para tablets e celulares) */
+  .tabela-estoque {
+    font-size: 0.85rem; /* Reduz o tamanho da fonte da tabela */
+  }
+
+  .tabela-estoque th,
+  .tabela-estoque td {
+    padding: 10px; /* Reduz o espaçamento interno das células da tabela */
+  }
+
+  .painel-container {
+    padding: 30px 20px; /* Menos espaço no painel para caber melhor em telas pequenas */
+  }
+
+  .painel-container h1 {
+    font-size: 1.5rem; /* Título menor para dispositivos menores */
+  }
+
+  .painel-links a {
+    font-size: 0.95rem; /* Texto dos botões um pouco menor */
+    padding: 10px; /* Reduz o tamanho dos botões */
+  }
+}
+
+.valores-linha {
+  display: flex;                     /* Usa Flexbox para organizar os itens lado a lado */
+  justify-content: space-between;   /* Espaça os itens igualmente com espaço entre eles */
+  gap: 1rem;                         /* Espaço entre os itens */
+  flex-wrap: wrap;                  /* Permite que os itens quebrem linha se não couberem (responsivo) */
+  padding: 0rem;                    /* Remove o espaçamento interno */
+}
+
+
+.valores-linha .sobre-container {
+  flex: 1;                          /* Cada item ocupa o mesmo espaço disponível */
+  min-width: 250px;                /* Largura mínima de cada item */
+  max-width: 400px;                /* Largura máxima para evitar que fique muito largo */
+  background-color: #ffffff;       /* Fundo branco */
+  padding: 1.5rem;                 /* Espaçamento interno */
+  border-radius: 12px;             /* Cantos arredondados */
+  box-shadow: 0 6px 15px rgb(0, 0, 0); /* Sombra para destacar o card */
+}
+
+ 
+.valores-linha h2 {
+  color: #a046ea;                  /* Cor roxa para o título */
+  margin-bottom: 1.8rem;           /* Espaço abaixo do título */
+}
+
+
+.valores-linha ul {
+  padding-left: 0rem;              /* Remove o recuo padrão da lista */
+  text-align: left;                /* Alinha o texto à esquerda */
+  list-style-type: none;           /* Remove os marcadores (bolinhas) da lista */
+}
+
+
+.valores-linha li {
+  margin-bottom: 0.5rem;           /* Espaço entre os itens da lista */
+}
+
+
+.sobre-container {
+  max-width: 2600px;               /* Limita a largura máxima */
+  margin: 50px;                  /* Centraliza horizontalmente */
+  padding: 2rem;                   /* Espaço interno */
+  background-color: #fad0ec;       /* Fundo rosa claro (painel da seção "sobre") */
+  border-radius: 12px;             /* Cantos arredondados */
+  box-shadow: 0 8px 20px rgb(0, 0, 0); /* Sombra invisível (transparente) */
+  text-align: center;              /* Centraliza o conteúdo */
+}
+
+
+.sobre-container h2 {
+  color: #a046ea;                  /* Título com cor roxa */
+  margin-bottom: 0.5rem;           /* Espaço abaixo do título */
+}
+
+
+.sobre-container p {
+  font-size: 1.1rem;               /* Tamanho da fonte um pouco maior que o padrão */
+  color: #000000;                  /* Cor preta para o texto */
+  line-height: 1.6;                /* Espaçamento entre linhas para facilitar a leitura */
+}
+
+
+/*pag inicial*/
+/* Estilo da Navbar */
+
+.navbar {
+  display: flex;                                /* Flexbox para posicionar itens lado a lado */
+  justify-content: space-between;              /* Espaço entre logo e links */
+  align-items: center;                         /* Alinha verticalmente ao centro */
+  padding: 15px 40px;                          /* Espaçamento interno: 15px em cima/baixo, 40px nas laterais */
+  background-color: rgb(255, 255, 255);        /* Fundo branco */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.993);   /* Sombra inferior para destaque */
+  position: fixed;                             /* Fixa a navbar no topo da tela */
+  top: 0;                                       /* Cola no topo */
+  width: 100%;                                  /* Ocupa toda a largura */
+  font-size: 20px;                              /* Tamanho da fonte da navbar */
+}
+
+.navbar .logo img {
+  height: 40px;                                 /* Altura do logo na navbar */
+}
+
+.nav-links {
+  list-style: none;                             /* Remove os marcadores da lista */
+  display: flex;                                /* Exibe os itens lado a lado */
+  gap: 60px;                                    /* Espaço entre os itens da lista */
+  margin: 0;                                    /* Remove margens padrão */
+  padding: 0;                                   /* Remove preenchimento padrão */
+}
+
+.nav-links li a {
+  font-family: 'monospace', sans-serif;         /* Fonte do link */
+  padding: 15px 40px;                           /* Espaço interno dos links */
+  text-decoration: none;                        /* Remove sublinhado */
+  color: rgb(0, 0, 0);                          /* Cor preta */
+  font-weight: 100;                             /* Peso leve da fonte */
+}
+
+.search-icon {
+  color: black;                                 /* Cor preta para ícone de busca */
+  font-weight: 500;                             /* Peso médio */
+  cursor: pointer;                              /* Muda o cursor ao passar o mouse */
+}
+
+/* Ajustes no corpo para não ficar atrás da navbar */
+.login-body {
+  margin: 0px;                                  /* Remove margem */
+  padding: 0px;                                 /* Remove preenchimento */
+  background: linear-gradient(to right, #ff00cc, #3333ff); /* Fundo em degradê rosa → azul */
+  min-height: 10vh;                             /* Altura mínima de 10% da tela */
+  display: flex;                                /* Flexbox */
+  justify-content: center;                      /* Centraliza horizontalmente */
+  align-items: center;                          /* Centraliza verticalmente */
+}
+
+.login-container {
+  background: rgb(255, 255, 255);               /* Fundo branco para o container */
+  padding: 1px;                                 /* Espaço interno */
+  border-radius: 2px;                           /* Cantos levemente arredondados */
+  text-align: center;                           /* Centraliza o conteúdo */
+  margin-top: 100px;                            /* Empurra para baixo para não cobrir a navbar */
+}
+
+/*IMAGEM DO LOGIN, TAMANHO*/
+.login-container img {
+  max-width: 1790px;                            /* Largura máxima da imagem */
+  height: 87vh;                                 /* Altura proporcional à tela */
+  border-radius: 1px;                           /* Cantos quase retos */
+}
+
+.login-logo {
+  width: 40px;                                  /* Tamanho do logo de login */
+  margin-bottom: 20px;                          /* Espaço abaixo do logo */
+}
+
+form {
+  display: flex;                                /* Layout em coluna */
+  flex-direction: column;                       /* Elementos um embaixo do outro */
+  gap: 15px;                                     /* Espaço entre os elementos */
+}
+
+input {
+  padding: 10px;                                /* Espaço interno no campo */
+  box-sizing: border-box;                       /* Inclui padding na largura total */
+  border-radius: 5px;                           /* Cantos arredondados */
+  border: 1px solid #000000;                    /* Borda preta fina */
+}
+
+button {
+  padding: 10px;                                /* Espaço interno */
+  background-color: #ff00cc;                    /* Cor de fundo rosa */
+  color: white;                                 /* Texto branco */
+  border: none;                                 /* Sem borda */
+  border-radius: 5px;                           /* Cantos arredondados */
+  cursor: pointer;                              /* Cursor de clique */
+  font-weight: bold;                            /* Texto em negrito */
+}
+
+.login-info {
+  margin-top: 15px;                             /* Espaço acima das informações extras */
+}
+
+.login-info a {
+  text-decoration: none;                        /* Remove sublinhado */
+  color: #000;                                  /* Cor preta */
+}
+
+.top-header {
+  display: flex;                                /* Layout flexível */
+  justify-content: space-between;              /* Espaço entre os elementos */
+  align-items: center;                          /* Alinhamento vertical */
+  padding: 0px 40px;                            /* Espaçamento lateral */
+  background-color: rgb(255, 255, 255);         /* Fundo branco */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.993);   /* Sombra inferior */
+}
+
+.logo img {
+  height: 40px;                                 /* Altura do logo */
+}
+
+.nav-menu {
+  display: flex;                                /* Layout horizontal dos links */
+  gap: 30px;                                    /* Espaço entre os links */
+}
+
+.nav-menu a {
+  display: flex;                                /* Flexbox no link */
+  justify-content: space-between;              /* Espaço interno entre elementos (ex: ícone e texto) */
+  align-items: center;                          /* Alinhamento vertical */
+  padding: 15px 40px;                           /* Espaço interno */
+  color: black;                                 /* Cor do texto */
+  font-weight: 100;                             /* Fonte leve */
+}
+
+.register-button a {
+  text-decoration: none;                        /* Remove sublinhado */
+  color: black;                                 /* Cor preta */
+  font-weight: bold;                            /* Negrito */
+}
+
+/*Banner da seção sobre*/
+/* Estilo para o banner principal */
+.banner {
+  width: 100%;
+  overflow: hidden;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+

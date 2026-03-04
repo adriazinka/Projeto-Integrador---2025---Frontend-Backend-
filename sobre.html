@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sobre - Cores & Sabores</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .fundo-fofinho {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .fundo-fofinho .camada {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background-repeat: repeat;
+      background-position: center;
+      pointer-events: none;
+      animation: deslizar 60s linear infinite;
+    }
+
+    .confetes {
+      background-image: url('');
+      opacity: 0.08;
+      background-size: 300px;
+    }
+
+    .sorvetinhos {
+      background-image: url('');
+      background: #000000;
+      opacity: 0.07;
+      background-size: 150px;
+    }
+
+    .nuvens {
+      background-image: url('https://png.pngtree.com/png-clipart/20230508/original/pngtree-cute-cloud-png-image_9151304.png');
+      opacity: 0.05;
+      background: #ff0c4559;
+      background-size: 500px;
+    }
+
+    @keyframes deslizar {
+      0% { background-position: 0 0; }
+      100% { background-position: 1000px 1000px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CAMADAS DE FUNDO FOFINHO -->
+  <div class="fundo-fofinho">
+    <div class="camada confetes"></div>
+    <div class="camada sorvetinhos"></div>
+    <div class="camada nuvens"></div>
+  </div>
+
+  <!-- Cabeçalho com logo e menu -->
+  <header class="top-header">
+    <div class="logo">
+      <img src="../Site da Empresa Cores & Sabores/igms/Cores&Sabores.png" alt="Cores & Sabores" class="logo">
+    </div>
+    <nav class="nav-menu">
+      <a href="produtos.html">Produtos</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="estoque.html">Estoque</a>
+      <a href="contato.html">Fale Conosco</a>
+    </nav>
+    <div class="register-button">
+      <a href="cadastro.html"><strong>Cadastre-se</strong></a>
+    </div>
+  </header>
+
+  <!-- Banner principal -->
+  <section class="banner">
+    <img src="../Site da Empresa Cores & Sabores/BANNER CORES E SABORES.png" alt="Banner Sorvete Contate-nos">
+  </section>
+
+  <!-- Seção sobre -->
+  <section class="sobre-container">
+    <h2>🍦 Sobre Nós – Cores e Sabores</h2>
+    <p>
+      O Sr. Muhamed, proprietário da Sorveteria Cores & Sabores, localizada no Centro de Jaboticabal, é dono de uma empresa de sorvetes muito famosa na região. A sorveteria teve início em 1890 com seu pai, que começou com uma pequena tenda de sorvetes.
+    </p>
+
+    <br />
+
+    <div class="sobre-container">
+      <h2>🌱 Nosso Compromisso com a Sustentabilidade</h2>
+      <p>
+        Na Cores e Sabores, acreditamos que é possível crescer sem deixar de cuidar do planeta. Por isso, adotamos práticas sustentáveis em toda a nossa cadeia de produção
+      </p>
+    </div>
+
+    <br />
+
+    <div class="">
+      <h2></h2>
+      <p>
+        
+      </p>
+    </div>
+  </section>
+
+  <!-- Seção valores -->
+  <section class="valores">
+    <div class="valores-linha">
+
+      <div class="sobre-container">
+        <h2>Missão</h2>
+        <ul>
+          <li>Democratizar o acesso a um sorvete de qualidade para todos os brasileiros e ajudar pequenos empreendedores a abrirem seu próprio negócio.</li>
+        </ul>
+      </div>
+
+      <div class="sobre-container">
+        <h2>Visão</h2>
+        <ul>
+          <li>Ser uma das maiores redes de franquias no mercado, sendo reconhecida por tornar a fábrica de sorvete favorita do consumidor brasileiro.</li>
+        </ul>
+      </div>
+
+      <div class="sobre-container">
+        <h2>Valores</h2>
+        <ul>
+          <li>Atitude de Dono, Integração, Excelência, Agilidade e Segurança.</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Seção localização com fundo bonito já existente -->
+  <section style="margin-top: 50px; text-align: center; padding: 50px 20px; background: linear-gradient(135deg, #ffeaf4, #fdf6e3); border-radius: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+    <h2 style="font-size: 2rem; color: #ff6f91; margin-bottom: 10px; text-shadow: 1px 1px 3px rgba(0,0,0,0.1);">📍 Nossa Localização</h2>
+    <p style="font-size: 1.1rem; color: #6c5b7b; text-shadow: 1px 1px 2px rgba(0,0,0,0.1);">Venha nos visitar no coração de Jaboticabal!</p>
+
+    <div style="margin: 30px auto; max-width: 90%; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.15); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117518.29082330398!2d-48.555013!3d-21.25999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94b96d9455d7bf11%3A0x3fcfb58014b729fb!2sJaboticabal%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1716922930000!5m2!1spt-BR!2sbr" 
+        width="100%" 
+        height="450" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <a href="https://www.google.com/maps/place/Jaboticabal,+SP/" 
+       target="_blank" 
+       style="display: inline-block; margin-top: 20px; padding: 12px 25px; background: linear-gradient(45deg, #ff0c45, #ffc3a0); color: #fff; text-decoration: none; border-radius: 15px; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: background 0.3s ease;"
+       onmouseover="this.style.background='linear-gradient(45deg, #ffc3a0, #ff6f91)'"
+       onmouseout="this.style.background='linear-gradient(45deg, #ff6f91, #ffc3a0)'">
+      Ver mapa maior
+    </a>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    &copy; 2025 Cores & Sabores. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>

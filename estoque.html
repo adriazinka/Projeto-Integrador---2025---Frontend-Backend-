@@ -1,0 +1,114 @@
+<!DOCTYPE html>  
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sorvetes - Cores & Sabores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-header">
+    <div class="logo">
+      <img src="../Site da Empresa Cores & Sabores/igms/Cores&Sabores.png" alt="Logo Cores & Sabores" class="logo">
+    </div>
+    <nav class="nav-menu">
+      <a href="produtos.html">Produtos</a></li>
+      <a href="sobre.html">Sobre</a></li>
+      <a href="estoque.html">Estoque</a></li>
+      <a href="contato.html">Fale Conosco</a></li>
+    </nav>
+    <div class="register-button">
+      <a href="cadastro.html"><strong>Cadastre-se</strong></a>
+    </div>
+  </header>
+
+  <section>
+    <div style="margin-top: -100px;"></div>
+    <h2>Estoque de Sorvetes</h2>
+
+    <input type="text" id="buscaSabor" placeholder="Buscar sabor..." style="margin-bottom: 10px; padding: 5px; width: 400px;">
+    
+    <table id="tabelaSorvetes" class="tabela-estoque" border="1" cellpadding="8" cellspacing="0">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Sabor</th>
+          <th>Litros</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Conteúdo gerado via JavaScript -->
+      </tbody>
+    </table>
+
+    <div style="margin-top: 50px;">
+      <a href="#topo" class="btn-voltar">Ir para o topo</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Cores & Sabores. Todos os direitos reservados.
+  </footer>
+
+  <script>
+    const sorvetes = [
+      { id: '01', sabor: 'Abacaxi', litros: '1L  /  5L  /  10L' },
+      { id: '02', sabor: 'Abacaxi à Francesa', litros: '1L  /  5L  ' },
+      { id: '03', sabor: 'Açaí', litros: '1L  /  5L  /  10L' },
+      { id: '04', sabor: 'Alfajor', litros: '1L  /  5L  /  10L' },
+      { id: '05', sabor: 'Banana Caramelizada', litros: '1L  /  5L  /  10L' },
+      { id: '06', sabor: 'Bosque Nevado', litros: '1L  /  5L  /  10L' },
+      { id: '07', sabor: 'Cereja', litros: ' 10L' },
+      { id: '08', sabor: 'Chocolate', litros: '1L  /  5L  /  10L' },
+      { id: '09', sabor: 'Chocomenta', litros: '1L  /  5L  /  10L' },
+      { id: '10', sabor: 'Coco', litros: '1L  /  5L '},
+      { id: '11', sabor: 'Creme do Céu', litros: '1L  /  5L  /  10L' },
+      { id: '12', sabor: 'Creme', litros: '1L  /  5L  /  10L' },
+      { id: '13', sabor: 'Flocos', litros: '1L  /  5L  /  10L' },
+      { id: '14', sabor: 'Iogurte com Amora', litros: '1L  /  5L  /  10L' },
+      { id: '15', sabor: 'Kimdovo', litros: '5L  /  10L' },
+      { id: '16', sabor: 'Laka', litros: '1L  /  5L  /  10L' },
+      { id: '17', sabor: 'Leite Condensado', litros: '1L  /  5L  /  10L' },
+      { id: '18', sabor: 'Limão', litros: '1L' },
+      { id: '19', sabor: 'Mamão com Cassis', litros: '1L  /  5L  /  10L' },
+      { id: '20', sabor: 'Maracujá', litros: '1L  /  5L  /  10L' },
+      { id: '21', sabor: 'Milho Verde', litros: '1L  /  5L  /  10L' },
+      { id: '22', sabor: 'Morango', litros: '1L  /  5L  /  10L' },
+      { id: '23', sabor: 'Nozes', litros: '1L  /  5L  /  10L' },
+      { id: '24', sabor: 'Passas ao Rum', litros: '1L  /  5L  /  10L' },
+      { id: '25', sabor: 'Pistache', litros:  ' 5L  /  10L' },
+      { id: '26', sabor: 'Sensação', litros: '1L  /  5L  /  10L' },
+      { id: '28', sabor: 'Torta Alemã', litros: '1L  /  5L  /  10L' },
+      { id: '29', sabor: 'Torta de Limão', litros: '1L  /  5L  /  10L' },
+      { id: '30', sabor: 'Trufa', litros: '1L  /  5L  /  10L' },
+      { id: '31', sabor: 'Uva', litros: '  5L  ' }
+    ];
+
+    function renderTabela(lista) {
+      const tbody = document.querySelector('#tabelaSorvetes tbody');
+      tbody.innerHTML = '';
+      lista.forEach(sorvete => {
+        const row = document.createElement('tr');
+        row.innerHTML = `
+          <td>${sorvete.id}</td>
+          <td>${sorvete.sabor}</td>
+          <td>${sorvete.litros}</td>
+        `;
+        tbody.appendChild(row);
+      });
+    }
+
+    // Filtro por sabor
+    document.getElementById('buscaSabor').addEventListener('input', function () {
+      const termo = this.value.toLowerCase();
+      const filtrados = sorvetes.filter(s => s.sabor.toLowerCase().includes(termo));
+      renderTabela(filtrados);
+    });
+
+    // Carregar ao iniciar
+    renderTabela(sorvetes);
+  </script>
+
+</body>
+</html>
